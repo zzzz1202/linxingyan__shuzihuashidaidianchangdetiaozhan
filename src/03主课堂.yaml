@@ -74,7 +74,7 @@ $schema: Dialog
         文本: 疫情期间餐饮行业受到了巨大冲击，很多看起来屹立不倒的大型连锁企业都损失惨重，但是西贝却开启数字化转型，将线下业务转移到线上，成功化危机为转机，
     #1
     - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/LN2ZDyd0_J5x4cWodrH7j.webp.png
+        地址: https://static.cleword.cn/uploads/162cc699/Oo8in1v7fGc3ehzh6pyHc.webp.png
     
     - 发言:
         谁: 李泉老师
@@ -101,6 +101,9 @@ $schema: Dialog
         谁: 李泉老师
         说:
           - 丽丽说的没错，数字化带来了新增长，新增长带来了新需求。
+    #2
+    - 图片:
+        地址: https://static.cleword.cn/uploads/162cc699/W84nrRt2ptezvz-S0VcYk.webp.png
     - 发言:
         谁: 李泉老师
         说:
