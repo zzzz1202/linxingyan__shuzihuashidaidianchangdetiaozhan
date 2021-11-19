@@ -367,7 +367,10 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/uxxtGj-VKVp3t-mZnZR6g.webp.png
     
-    
+    - 发言:
+        谁: 
+        说:
+          - 
     - 大纲:
         标题: 4.测试练习
         等级: 1
