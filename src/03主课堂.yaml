@@ -285,9 +285,7 @@ $schema: Dialog
         谁: 李泉老师
         说:
           - 因此，数字新时代，门店店长不仅要有传统的能力，更是要在线上运营和品牌营销等方面做好准备。
-    #7
-    - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/FdI5XS59b70cRsKnaXJp7.webp.png
+    
     - 发言:
         谁: 李泉老师
         说:      
@@ -438,7 +436,10 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/sYtbdt88mmDILIb-GFkne.webp.png
     
-    
+    - 发言:
+        谁: 李泉老师
+        说:
+          - 是的，总结
     
     
     - 大纲:
