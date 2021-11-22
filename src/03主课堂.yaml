@@ -245,9 +245,12 @@ $schema: Dialog
         谁: 李泉老师
         说:
           - 没错，店长不仅要考虑线下顾客的消费逻辑，更要考虑到线上顾客的特点。
+    - 引用: 
+        文本: 数字化使店长必须掌握线上门店的运营能力。
+    
     #5
-    - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/DeSmASk2DlA6SFulZQrxn.webp.png
+    #- 图片:
+    #    地址: https://static.cleword.cn/uploads/162cc699/DeSmASk2DlA6SFulZQrxn.webp.png
     
     - 发言:
         谁: 李泉老师
