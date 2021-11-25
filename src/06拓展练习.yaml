@@ -55,7 +55,7 @@ $schema: Dialog
             
          
     - Survey:
-          type: radio
+          type: 多选
           title: 2、数字化时代店长门店运营应具备的能力（ ）。
           options:
             - 标记: A
