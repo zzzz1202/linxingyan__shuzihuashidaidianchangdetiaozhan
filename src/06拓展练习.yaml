@@ -50,7 +50,7 @@ $schema: Dialog
             - 标记: D
               内容: 网络和快递可以触达   
           answer:
-            - B
+            - 【B】
               
             
          
@@ -72,7 +72,7 @@ $schema: Dialog
             - 标记: D
               内容: 个人IP的打造能力 
           answer:
-            - A,B,C,D
+            - 【A,B,C,D】
           
     
      
