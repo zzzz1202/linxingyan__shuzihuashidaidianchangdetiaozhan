@@ -102,7 +102,7 @@ $schema: Dialog
         - 发言:
             谁: 小淘
             说:
-            - Yeah!恭喜你
+            - Yeah!恭喜你~
         - 撒花: 
         
     
